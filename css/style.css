@@ -16,6 +16,7 @@ h2,
 h3 {
   color: #0b2a6b;
   font-family: "roboto" sans-serif;
+  padding-left: 10px;
 }
 
 .card {
