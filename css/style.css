@@ -1,0 +1,31 @@
+body {
+  background-color: #f4f7fb;
+  font-family: "montserrat" sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+  color: #0b2a6b;
+  font-family: "roboto" sans-serif;
+}
+
+.card {
+  background-color: white;
+}
+
+#main-title {
+  text-transform: uppercase;
+}
+
+nav a {
+  text-decoration: none;
+}
+
+#top {
+  background-image: url("../images/logo\ digital\ service.png");
+  background-size: cover;
+  background-position: center;
+}
