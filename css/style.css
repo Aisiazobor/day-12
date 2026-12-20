@@ -30,16 +30,34 @@ h3 {
 
 nav a {
   text-decoration: none;
+  color: #444444;
+  font-family: "roboto" san;
+}
+
+nav a:hover {
+  color: rgb(191, 140, 239);
 }
 
 #top {
   background-image: url("../images/logo\ digital\ service.png");
+  background-color: #ffffff9b;
   background-size: cover;
   background-position: center;
+  padding-left: 10px;
+  position: sticky;
+  top: 0px;
 }
 
 .image {
   max-width: 100%;
   display: block;
   border-radius: 50%;
+}
+
+nav ul {
+  display: flex;
+  flex-direction: row;
+  list-style-type: none;
+  gap: 30px;
+  padding-left: 10px;
 }
